@@ -8,33 +8,29 @@
 "github:endevco/aube" = "1"
 "cargo:uv" = "0.11"
 
-"aqua:biomejs/biome" = "2"
+"aqua:biomejs/biome" = "2.6"
 "aqua:tombi-toml/tombi" = "1"
 "aqua:orhun/git-cliff" = "2"
 "cargo:committed" = "1"
 "cargo:prek" = "0.4"
 "cargo:typos-cli" = "1"
-"pipx:yamlfix" = "1"
 
 [tasks.install]
 description = "Install JavaScript dependencies (aube)"
 run = "aube install"
 
 [tasks.format]
-description = "Check formatting (biome, tombi, yamlfix)"
+description = "Check formatting (biome, tombi)"
 run = [
   "biome format .",
   "tombi format --check .",
-  # aube-lock.yaml is a generated lockfile owned by aube; don't reformat it.
-  "yamlfix -c {{cwd}}/.yamlfix.toml -e aube-lock.yaml --check .",
 ]
 
 [tasks."format:fix"]
-description = "Apply formatting fixes (biome, tombi, yamlfix)"
+description = "Apply formatting fixes (biome, tombi)"
 run = [
   "biome format --write .",
   "tombi format .",
-  "yamlfix -c {{cwd}}/.yamlfix.toml -e aube-lock.yaml .",
 ]
 
 [tasks.lint]
