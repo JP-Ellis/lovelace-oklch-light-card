@@ -7,6 +7,10 @@ disable = [
   # Title-case enforcement mangles version strings ("v0.1.0" -> "V0.1.0") and
   # acronyms ("gpg" -> "Gpg"); headings here are intentionally sentence-case.
   "MD063",
+  # A heading may lead straight into a subheading, as in the changelog.
+  "MD082",
+  # Headings may contain inline code.
+  "MD093",
 ]
 
 [MD040]
