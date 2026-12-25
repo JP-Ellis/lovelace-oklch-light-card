@@ -32,7 +32,9 @@ what the bulb actually can and can't reproduce.
 
 1. Download `oklch-light-card.js` from the latest
    [release](https://github.com/JP-Ellis/lovelace-oklch-light-card/releases).
+
 2. Copy it to `<config>/www/community/lovelace-oklch-light-card/`.
+
 3. Add a Lovelace resource:
 
    ```yaml
@@ -81,10 +83,10 @@ npm run build   # → dist/oklch-light-card.js
 
 ## Why OkLCh?
 
-OkLCh is built on Oklab (Björn Ottosson, 2020). It’s perceptually uniform —
+OkLCh is built on Oklab (Björn Ottosson, 2020). It's perceptually uniform —
 equal steps in L feel like equal lightness steps, equal steps in H feel like
 equal hue rotations. Compared to HSL/HSV, the difference is most visible around
-yellows and cyans, where HSL pickers feel “lumpy.”
+yellows and cyans, where HSL pickers feel "lumpy."
 
 ## License
 
